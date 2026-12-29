@@ -1,0 +1,26 @@
+@'
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Installed packages and build output
+node_modules/
+dist/
+src/generated/
+
+# Test reports and logs
+coverage/
+logs/
+*.log
+
+# Keys and certificates
+*.pem
+*.key
+
+# Local data and OS files
+postgres-data/
+redis-data/
+.DS_Store
+Thumbs.db
+'@ | Set-Content -Encoding ascii .gitignore
