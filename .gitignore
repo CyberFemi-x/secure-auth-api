@@ -24,3 +24,4 @@ redis-data/
 .DS_Store
 Thumbs.db
 '@ | Set-Content -Encoding ascii .gitignore
+/src/generated/prisma
