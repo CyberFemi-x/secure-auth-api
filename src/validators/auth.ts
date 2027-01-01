@@ -7,6 +7,9 @@ const blocked = new Set([
   "123456789012345",
   "qwertyuiopasdfgh",
   "iloveyouiloveyou",
+  "Password123Password123",
+  "0124567801234567",
+  
 ]);
 
 export const registerSchema = z.strictObject({
